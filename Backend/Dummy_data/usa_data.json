@@ -1,0 +1,17 @@
+{
+    "country": "USA",
+    "gainers": [
+        {"sector": "Agricultural Products", "change": "+1.5%"},
+        {"sector": "Steel & Aluminum", "change": "+1.2%"},
+        {"sector": "Textiles", "change": "+0.9%"},
+        {"sector": "Chemicals", "change": "+0.7%"},
+        {"sector": "Pharmaceuticals", "change": "+0.6%"}
+    ],
+    "losers": [
+        {"sector": "Automotive Parts", "change": "-2.1%"},
+        {"sector": "Consumer Electronics", "change": "-1.8%"},
+        {"sector": "Footwear", "change": "-1.5%"},
+        {"sector": "Apparel", "change": "-1.3%"},
+        {"sector": "Machinery", "change": "-1.0%"}
+    ]
+}

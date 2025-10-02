@@ -1,0 +1,17 @@
+{
+    "country": "Europe",
+    "gainers": [
+        {"sector": "High-Tech Manufacturing", "change": "+1.6%"},
+        {"sector": "Biotech & Pharma", "change": "+1.3%"},
+        {"sector": "Luxury Goods Exports", "change": "+0.9%"},
+        {"sector": "Renewable Energy Tech", "change": "+0.8%"},
+        {"sector": "Precision Machinery", "change": "+0.7%"}
+    ],
+    "losers": [
+        {"sector": "Automotive Exports", "change": "-2.2%"},
+        {"sector": "Agricultural Imports", "change": "-1.9%"},
+        {"sector": "Chemicals Production", "change": "-1.6%"},
+        {"sector": "Steel & Base Metals", "change": "-1.4%"},
+        {"sector": "Textile Imports", "change": "-1.0%"}
+    ]
+}

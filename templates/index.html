@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TariffWatch - Global Tariff Insights</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">Tariff<span class="highlight">Watch</span></div>
+            <nav>
+                <ul>
+                    <li><a href="#dashboard">Dashboard</a></li>
+                    <li><a href="#map-section">Global Map</a></li>
+                    <li><a href="#gainers-losers">Gainers & Losers</a></li>
+                    <li id="user-access-li" class="user-access"><a href="/login"><i class="fas fa-user-circle"></i> Login / Register</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="container">
+                <div id="welcome-message-container"></div>
+                
+                <div id="hero-content">
+                    <h1>Real-Time Tariff Insights for Savvy Investors.</h1>
+                    <p>Track, analyze, and anticipate global trade policy impacts across sectors and nations.</p>
+                    <button id="hero-explore-btn" class="btn btn-primary">Explore Tariffs Now</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="dashboard" class="dashboard section-padding">
+            <div class="container">
+                <h2>Market Overview</h2>
+                <div class="dashboard-grid">
+                    <div class="card">
+                        <h3><i class="fas fa-chart-line"></i> Global Tariff Trends</h3>
+                        <canvas id="globalTrendsChart"></canvas>
+                    </div>
+                    <div class="card">
+                        <h3><i class="fas fa-globe"></i> USA-India Tariffs</h3>
+                        <canvas id="usaIndiaTariffChart"></canvas>
+                    </div>
+                    <div class="card">
+                        <h3><i class="fas fa-arrow-up"></i> Top Gaining Sector (USA)</h3>
+                        <p class="value-text">Electronics Manufacturing</p>
+                        <p class="sub-value-text">+2.3% in past month due to import duties.</p>
+                    </div>
+                    <div class="card">
+                        <h3><i class="fas fa-arrow-down"></i> Top Losing Sector (EU)</h3>
+                        <p class="value-text">Automotive Exports</p>
+                        <p class="sub-value-text">-1.8% due to increased tariffs.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="map-section" class="global-map section-padding">
+            <div class="container">
+                <h2>Interactive Global Tariff Map</h2>
+                <p class="lead-text">Visualize tariff impact across nations with a dynamic, data-driven map.</p>
+                <div id="map-container" class="placeholder-map"></div>
+            </div>
+        </section>
+
+        <section id="gainers-losers" class="gainers-losers section-padding">
+            <div class="container">
+                <h2>Sector Gainers & Losers</h2>
+                <div class="tab-buttons">
+                    <button class="btn btn-secondary">USA</button>
+                    <button class="btn btn-secondary">India</button>
+                    <button class="btn btn-secondary">China</button>
+                    <button class="btn btn-secondary">Europe</button>
+                </div>
+                <div class="gainers-losers-grid"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 TariffWatch. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="/js/script.js"></script>
+</body>
+</html>

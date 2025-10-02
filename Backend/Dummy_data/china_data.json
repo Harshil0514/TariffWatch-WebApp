@@ -1,0 +1,17 @@
+{
+    "country": "China",
+    "gainers": [
+        {"sector": "Electric Vehicles", "change": "+2.0%"},
+        {"sector": "Rare Earth Metals", "change": "+1.7%"},
+        {"sector": "AI & Software", "change": "+1.3%"},
+        {"sector": "Solar Panel Mfg.", "change": "+1.0%"},
+        {"sector": "Shipping & Logistics", "change": "+0.8%"}
+    ],
+    "losers": [
+        {"sector": "Agricultural Imports", "change": "-2.8%"},
+        {"sector": "Semiconductor Imports", "change": "-2.3%"},
+        {"sector": "Luxury Auto Imports", "change": "-1.9%"},
+        {"sector": "Fashion Retail", "change": "-1.4%"},
+        {"sector": "Tourism & Hospitality", "change": "-1.1%"}
+    ]
+}

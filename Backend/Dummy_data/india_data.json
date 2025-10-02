@@ -1,0 +1,17 @@
+{
+    "country": "India",
+    "gainers": [
+        {"sector": "IT Services", "change": "+1.8%"},
+        {"sector": "Generic Pharma", "change": "+1.1%"},
+        {"sector": "Automotive Components", "change": "+0.8%"},
+        {"sector": "Renewable Energy", "change": "+0.7%"},
+        {"sector": "Textile Exports", "change": "+0.5%"}
+    ],
+    "losers": [
+        {"sector": "Electronics Imports", "change": "-2.5%"},
+        {"sector": "Luxury Goods", "change": "-2.0%"},
+        {"sector": "Heavy Machinery Imports", "change": "-1.7%"},
+        {"sector": "Edible Oils", "change": "-1.2%"},
+        {"sector": "Plastic Products", "change": "-0.9%"}
+    ]
+}
