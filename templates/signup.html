@@ -4,42 +4,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sign Up - TariffWatch</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
     <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-        body { background-color: var(--background-color); font-family: var(--font-primary); color: var(--text-color); }
-        .auth-container { display: flex; justify-content: center; align-items: center; height: 100vh; padding: 20px; }
-        .auth-form { background-color: var(--surface-color); padding: 40px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5); width: 100%; max-width: 400px; text-align: center; }
-        .auth-logo { width: 100px; margin: 0 auto 10px auto; }
-        .brand-name { font-family: var(--font-secondary); font-size: 2.2rem; font-weight: 700; color: var(--text-color); margin-bottom: 1rem; }
-        .brand-name .highlight { color: var(--secondary-color); }
-        .auth-form h2 { font-size: 1.5rem; margin-bottom: 1.5rem; color: var(--text-muted-color); border-bottom: none; }
-        .flash-message { padding: 1rem; margin-bottom: 1rem; border-radius: 5px; background-color: #5d3a3a; color: #ffbaba; border: 1px solid var(--negative-change); }
-        .form-group { margin-bottom: 1.5rem; text-align: left; }
-        .form-group label { display: block; margin-bottom: 8px; font-weight: 500; color: var(--text-muted-color); }
-        .form-group input { width: 100%; padding: 12px; background-color: var(--background-color); border: 1px solid #444; border-radius: 5px; color: var(--text-color); font-size: 1rem; }
-        .auth-form .btn { width: 100%; margin-top: 1rem; }
-        .auth-form p { margin-top: 1.5rem; color: var(--text-muted-color); }
-        .auth-form a { color: var(--primary-color); text-decoration: none; font-weight: 600; }
-        .auth-form a:hover { text-decoration: underline; }
-    </style>
+
 </head>
 <body>
     <div class="auth-container">
-        <div class="auth-form">
-            <img src="/img/logo.png" alt="TariffWatch Logo" class="auth-logo">
-            <div class="brand-name">Tariff<span class="highlight">Watch</span></div>
+
+       <div class="auth-box">
+
+          <div class="login-body">
+
+             <div class="login-logo-panel">
+                <img src="{{ url_for('static', filename='img/logo.png') }}" alt="TariffWatch Logo" class="logo">
+                <div class="brand-name">Tariff<span class="highlight">Watch</span></div>
+
+             </div>
+
+         <div class="login-form-panel">
             <h2>Create Your Account</h2>
 
-            {% with messages = get_flashed_messages() %}
+            {% with messages = get_flashed_messages(with_categories=true) %}
               {% if messages %}
-                <div class="flash-message">
-                  {{ messages[0] }}
-                </div>
+                {% for category, message in messages %}
+                  <div class="flash-message {{ category }}">{{ message }}</div>
+                {% endfor %}
               {% endif %}
             {% endwith %}
 
-            <form action="/signup" method="POST">
+            <form method="POST" action="{{ url_for('signup') }}">
                 <div class="form-group">
                     <label for="username">Username</label>
                     <input type="text" id="username" name="username" required>
@@ -52,10 +45,14 @@
                     <label for="password">Password</label>
                     <input type="password" id="password" name="password" required>
                 </div>
-                <button type="submit" class="btn btn-primary">Sign Up</button>
+                <button type="submit" class="btn">Sign Up</button>
             </form>
-            <p>Already have an account? <a href="/login">Login</a></p>
-        </div>
+                <p>Already have an account? <a href="{{ url_for('login') }}">Login</a></p>
+                </div>
+          </div>
+
+       </div>
+
     </div>
 </body>
 </html>>

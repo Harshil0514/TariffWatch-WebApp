@@ -7,22 +7,21 @@ from werkzeug.security import generate_password_hash, check_password_hash
 from flask_cors import CORS
 
 # --- App Initialization and Configuration ---
-app = Flask(__name__, 
-            static_folder='../', 
-            static_url_path='', 
+app = Flask(__name__,
+            static_folder='../',
+            static_url_path='',
             template_folder='../templates')
-CORS(app) 
+CORS(app)
 
-app.config['SECRET_KEY'] = 'a_super_secret_key_change_this' 
-app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///users.db' 
+app.config['SECRET_KEY'] = 'a_super_secret_key_change_this'
+app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:////home/HarshilGehlotDev/TariffWatch-WebApp/Backend/users.db'
 app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
 
 db = SQLAlchemy(app)
 login_manager = LoginManager(app)
-login_manager.login_view = 'login' 
+login_manager.login_view = 'login'
 
-DATA_DIR = os.path.join(os.path.dirname(__file__), 'dummy_data')
-
+DATA_DIR = os.path.join(os.path.dirname(__file__), '../data')
 
 # --- Database Model Definition ---
 class User(UserMixin, db.Model):
@@ -64,7 +63,7 @@ def signup():
         username = request.form.get('username')
         email = request.form.get('email')
         password = request.form.get('password')
-        
+
         # THIS IS THE NEW CHECK
         if not username:
             flash('A username is required.')
@@ -72,7 +71,7 @@ def signup():
 
         user_by_email = User.query.filter_by(email=email).first()
         user_by_username = User.query.filter_by(username=username).first()
-        
+
         if user_by_email:
             flash('That email address is already registered.')
             return redirect(url_for('signup'))
@@ -127,8 +126,8 @@ def status():
 def get_gainers_losers(country):
     filepath = os.path.join(DATA_DIR, f'{country.lower()}_data.json')
     if os.path.exists(filepath):
-        with open(filepath, 'r') as f: data = json.load(f) 
-        return jsonify(data) 
+        with open(filepath, 'r') as f: data = json.load(f)
+        return jsonify(data)
     else:
         return jsonify({"error": "Data not found for this country"}), 404
 @app.route('/api/chart/usa-india')

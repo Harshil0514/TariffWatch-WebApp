@@ -19,11 +19,15 @@
 }
 
 body {
+
+
     font-family: var(--font-primary);
     background-color: var(--background-color);
     color: var(--text-color);
+    margin: 0;
     line-height: 1.6;
 }
+
 
 .container {
     max-width: 1200px;
@@ -322,4 +326,122 @@ p {
     float: left;
     margin-right: 8px;
     opacity: 0.7;
+}
+/* This is the full-page container that centers the box */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* --- FINAL AUTH PAGE STYLES --- */
+
+/* The full-page wrapper that centers the box */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* The visible dark box */
+.auth-box {
+    width: 100%;
+    max-width: 800px; /* Made the box a bit smaller */
+    background-color: var(--surface-color);
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+    overflow: hidden;
+}
+
+/* The two-column layout container */
+.login-body {
+    display: flex;
+    align-items: stretch; /* Makes columns equal height */
+}
+
+/* The left panel with the logo */
+.login-logo-panel {
+    flex: 1;
+    padding: 40px;
+    text-align: center;
+    background-color: rgba(0,0,0,0.2);
+    /* This vertically centers the logo and title */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.login-logo-panel .logo {
+    max-width: 120px;
+    margin: 0 auto 20px;
+}
+
+.login-logo-panel h1 {
+    font-size: 2.5em;
+    font-family: var(--font-secondary);
+    margin-bottom: 0;
+    color: #f0c420;
+}
+
+/* The right panel with the form */
+.login-form-panel {
+    flex: 1;
+    padding: 40px;
+}
+
+/* Styling for the form elements */
+.login-form-panel h2 {
+    text-align: center;
+    font-size: 2em;
+    margin-bottom: 30px;
+    color: var(--text-color);
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    font-size: 0.9em; /* Slightly smaller label */
+    color: var(--text-muted-color);
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--background-color);
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    color: var(--text-color);
+    font-size: 1em;
+    transition: border-color 0.3s, box-shadow 0.3s; /* Smooth focus effect */
+}
+
+.form-group input:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+    outline: none;
+}
+
+.login-form-panel .btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 1.1em;
+    margin-top: 10px;
+}
+
+.login-form-panel p {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.9em;
+}
+.brand-name .highlight {
+    color: var(--secondary-color); /* This uses the golden color variable we set up */
 }

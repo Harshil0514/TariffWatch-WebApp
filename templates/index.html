@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TariffWatch - Global Tariff Insights</title>
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
     <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 </head>
@@ -28,7 +28,7 @@
         <section id="hero" class="hero">
             <div class="container">
                 <div id="welcome-message-container"></div>
-                
+
                 <div id="hero-content">
                     <h1>Real-Time Tariff Insights for Savvy Investors.</h1>
                     <p>Track, analyze, and anticipate global trade policy impacts across sectors and nations.</p>
@@ -84,7 +84,9 @@
             </div>
         </section>
     </main>
-
+    <footer class="footer">
+            <p class="disclaimer"><strong>Disclaimer:</strong> This is a prototype project. Data is for demonstration purposes only and should not be used for financial decisions.</p>
+    </footer>
     <footer class="footer">
         <div class="container">
             <p>&copy; 2025 TariffWatch. All rights reserved.</p>
@@ -93,6 +95,6 @@
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-    <script src="/js/script.js"></script>
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
 </body>
 </html>

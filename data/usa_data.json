@@ -1,8 +1,8 @@
 {
     "country": "USA",
     "gainers": [
-        {"sector": "Agricultural Products", "change": "+1.5%"},
-        {"sector": "Steel & Aluminum", "change": "+1.2%"},
+        {"sector": "Electronics Manufacturing", "change": "+2.3%"},
+        {"sector": "Agriculture Products", "change": "+1.5%"},
         {"sector": "Textiles", "change": "+0.9%"},
         {"sector": "Chemicals", "change": "+0.7%"},
         {"sector": "Pharmaceuticals", "change": "+0.6%"}
